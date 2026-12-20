@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem in Nikud Transfer
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not upload commercial fonts or files you are not authorized to share.
+  - type: input
+    id: version
+    attributes:
+      label: Tool version
+      placeholder: "e.g. V21"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: "e.g. Chrome 131 on Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: fonts
+    attributes:
+      label: Source and destination font details
+      description: Include font names and formats. Do not attach fonts unless redistribution is permitted.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Load source font…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample text, screenshots, or JSON report
+      description: Remove private or restricted material before sharing.
+    validations:
+      required: false
