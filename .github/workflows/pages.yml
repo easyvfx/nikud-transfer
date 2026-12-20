@@ -23,14 +23,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Create source archive
         run: |
-          zip -r nikud-transfer-source.zip . \
+          zip -r "$RUNNER_TEMP/nikud-transfer-source.zip" . \
             -x ".git/*" \
-            -x ".github/workflows/*"
+            -x ".github/workflows/*" \
+            -x "nikud-transfer-source.zip"
       - name: Upload source archive
         uses: actions/upload-artifact@v4
         with:
           name: nikud-transfer-source
-          path: nikud-transfer-source.zip
+          path: ${{ runner.temp }}/nikud-transfer-source.zip
           if-no-files-found: error
           retention-days: 30
 
