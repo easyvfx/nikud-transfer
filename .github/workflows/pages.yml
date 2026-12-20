@@ -15,6 +15,25 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  package-source:
+    name: Package source ZIP
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Create source archive
+        run: |
+          zip -r nikud-transfer-source.zip . \
+            -x ".git/*" \
+            -x ".github/workflows/*"
+      - name: Upload source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: nikud-transfer-source
+          path: nikud-transfer-source.zip
+          if-no-files-found: error
+          retention-days: 30
+
   deploy:
     environment:
       name: github-pages
