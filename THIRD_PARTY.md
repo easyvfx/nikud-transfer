@@ -1,6 +1,6 @@
 # Third-party components
 
-The HTML embeds this project's Python source and loads external runtime packages on demand. It does not bundle their distributions.
+The application embeds this project's Python source and loads runtime packages on demand. It does not bundle their distributions.
 
 | Component | Role | Upstream / license |
 | --- | --- | --- |
@@ -10,6 +10,8 @@ The HTML embeds this project's Python source and loads external runtime packages
 
 ## Bundled source font
 
-`assets/fonts/HebrewSRShevaNa.ttf` is the unchanged source font supplied by easyvfx. The same bytes are embedded in `index.html` for direct-file usage. Its embedded licensing record identifies copyright (c) 1997–2007 SIL International for the font software under SIL Open Font License 1.1, with Reserved Font Names “SIL” and “Ezra”, and copyright (c) 2003 & 2007 Ralph Hancock and John Hudson for Hebrew layout intelligence under MIT/X11. Full notices and license texts from that record are reproduced in [LICENSE-HebrewSRShevaNa.txt](assets/fonts/LICENSE-HebrewSRShevaNa.txt).
+`assets/fonts/HebrewSRShevaNa.ttf` is the unchanged source font supplied by easyvfx. Its licensing record identifies the font software under SIL Open Font License 1.1, with Reserved Font Names “SIL” and “Ezra”, and Hebrew layout intelligence under MIT/X11. Full notices and license texts are reproduced in [LICENSE-HebrewSRShevaNa.txt](assets/fonts/LICENSE-HebrewSRShevaNa.txt).
 
-Other fonts are user-provided. Font software is not relicensed under the application's MIT license. The four example comparison screenshots were supplied by easyvfx for public demonstration. The project license covers original contributions and does not relicense third-party fonts or text shown in them.
+Other fonts are user-provided. Font software is not relicensed under the application's MIT license. The project license covers original contributions and does not relicense third-party fonts or text shown in screenshots.
+
+The application file is `nikud-transfer.html`. The root `index.html` is a small redirect for GitHub Pages and local folder entry.
